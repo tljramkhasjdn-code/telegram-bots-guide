@@ -1,0 +1,1806 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>أكثر من 100 بوت تليجرام مفيد - دليل شامل 2025</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg-primary: #0f1419;
+    --bg-secondary: #1a2332;
+    --bg-card: #1e293b;
+    --bg-card-hover: #273449;
+    --accent: #2ea3f2;
+    --accent-glow: #2ea3f2;
+    --text-primary: #e6edf3;
+    --text-secondary: #8b949e;
+    --text-muted: #6e7681;
+    --border: #30363d;
+    --success: #3fb950;
+    --warning: #d29922;
+    --danger: #f85149;
+  }
+
+  /* 🎨 الثيمات الجديدة */
+  [data-theme="purple"] { --bg-primary:#1a0f2e; --bg-secondary:#2a1a4a; --bg-card:#2d1b4e; --bg-card-hover:#3a2461; --accent:#a855f7; --accent-glow:#a855f7; --text-primary:#f3e8ff; --text-secondary:#c4b5fd; --text-muted:#a78bfa; --border:#4c1d95; }
+  [data-theme="green"] { --bg-primary:#0a1f14; --bg-secondary:#0f2e1f; --bg-card:#143d2a; --bg-card-hover:#1a4d36; --accent:#10b981; --accent-glow:#10b981; --text-primary:#d1fae5; --text-secondary:#6ee7b7; --text-muted:#34d399; --border:#065f46; }
+  [data-theme="orange"] { --bg-primary:#1f1408; --bg-secondary:#2e1e0f; --bg-card:#3d2814; --bg-card-hover:#4d341a; --accent:#f59e0b; --accent-glow:#f59e0b; --text-primary:#fef3c7; --text-secondary:#fcd34d; --text-muted:#fbbf24; --border:#78350f; }
+  [data-theme="pink"] { --bg-primary:#2e0f1f; --bg-secondary:#4a1a34; --bg-card:#5c2144; --bg-card-hover:#6e2a52; --accent:#ec4899; --accent-glow:#ec4899; --text-primary:#fce7f3; --text-secondary:#f9a8d4; --text-muted:#f472b6; --border:#9d174d; }
+  [data-theme="dark-red"] { --bg-primary:#1a0a0a; --bg-secondary:#2e1010; --bg-card:#3d1515; --bg-card-hover:#4d1c1c; --accent:#ef4444; --accent-glow:#ef4444; --text-primary:#fee2e2; --text-secondary:#fca5a5; --text-muted:#f87171; --border:#7f1d1d; }
+  [data-theme="teal"] { --bg-primary:#0a1f1f; --bg-secondary:#0f2e2e; --bg-card:#143d3d; --bg-card-hover:#1a4d4d; --accent:#14b8a6; --accent-glow:#14b8a6; --text-primary:#ccfbf1; --text-secondary:#5eead4; --text-muted:#2dd4bf; --border:#115e59; }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Cairo', 'Tajawal', sans-serif;
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    line-height: 1.8;
+    min-height: 100vh;
+    transition: background 0.3s, color 0.3s;
+  }
+
+  .hero {
+    background: linear-gradient(135deg, #1a2332 0%, #0f1419 50%, #1a2332 100%);
+    padding: 80px 20px 60px;
+    text-align: center;
+    border-bottom: 1px solid var(--border);
+    position: relative;
+    overflow: hidden;
+  }
+  [data-theme] .hero {
+    background: linear-gradient(135deg, var(--bg-secondary) 0%, var(--bg-primary) 50%, var(--bg-secondary) 100%);
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: radial-gradient(circle at 30% 50%, rgba(46, 163, 242, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 70% 50%, rgba(63, 185, 80, 0.08) 0%, transparent 50%);
+    pointer-events: none;
+  }
+  .hero-content { position: relative; z-index: 1; max-width: 900px; margin: 0 auto; }
+  .hero-badge {
+    display: inline-block;
+    background: rgba(46, 163, 242, 0.15);
+    color: var(--accent);
+    padding: 8px 20px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    border: 1px solid rgba(46, 163, 242, 0.3);
+  }
+  .hero h1 {
+    font-size: clamp(32px, 5vw, 52px);
+    font-weight: 800;
+    margin-bottom: 20px;
+    background: linear-gradient(135deg, #ffffff 0%, var(--accent) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .hero p {
+    font-size: 18px;
+    color: var(--text-secondary);
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  .stats {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    padding: 40px 20px;
+    background: var(--bg-secondary);
+    border-bottom: 1px solid var(--border);
+  }
+  .stat-item { text-align: center; }
+  .stat-number {
+    font-size: 36px;
+    font-weight: 800;
+    color: var(--accent);
+    display: block;
+  }
+  .stat-label {
+    color: var(--text-secondary);
+    font-size: 14px;
+    margin-top: 4px;
+  }
+
+  /* 🎨 شريط الثيمات الجديد */
+  .theme-bar {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    padding: 16px;
+    background: var(--bg-secondary);
+    border-bottom: 1px solid var(--border);
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  .theme-bar span {
+    color: var(--text-secondary);
+    font-size: 14px;
+    align-self: center;
+  }
+  .theme-dot {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: all 0.2s;
+  }
+  .theme-dot:hover { transform: scale(1.15); }
+  .theme-dot.active { border-color: var(--text-primary); box-shadow: 0 0 0 3px var(--accent); }
+  .theme-dot[data-theme="blue"] { background: #2ea3f2; }
+  .theme-dot[data-theme="purple"] { background: #a855f7; }
+  .theme-dot[data-theme="green"] { background: #10b981; }
+  .theme-dot[data-theme="orange"] { background: #f59e0b; }
+  .theme-dot[data-theme="pink"] { background: #ec4899; }
+  .theme-dot[data-theme="teal"] { background: #14b8a6; }
+  .theme-dot[data-theme="dark-red"] { background: #ef4444; }
+  .theme-dot[data-theme="light"] { background: #f5f7fa; }
+
+  .controls {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px 20px;
+  }
+  .controls-row {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .search-box {
+    flex: 1;
+    min-width: 240px;
+    padding: 16px 24px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    color: var(--text-primary);
+    font-size: 16px;
+    font-family: inherit;
+    transition: all 0.3s;
+  }
+  .search-box:focus {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(46, 163, 242, 0.15);
+  }
+  .search-box::placeholder { color: var(--text-muted); }
+
+  /* ✨ أزرار جديدة (إضافة + أدمن) */
+  .add-btn {
+    padding: 16px 24px;
+    background: var(--accent);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-family: inherit;
+    font-weight: 700;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.2s;
+    white-space: nowrap;
+  }
+  .add-btn:hover { background: #1e88e5; transform: translateY(-2px); }
+  .admin-btn {
+    background: var(--bg-card);
+    color: var(--text-primary);
+    border: 1px solid var(--border);
+    padding: 16px 20px;
+    border-radius: 12px;
+    font-family: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  .admin-btn:hover { background: var(--bg-card-hover); }
+
+  .filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+    justify-content: center;
+  }
+  .filter-btn {
+    background: var(--bg-card);
+    color: var(--text-secondary);
+    border: 1px solid var(--border);
+    padding: 10px 18px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.2s;
+  }
+  .filter-btn:hover {
+    background: var(--bg-card-hover);
+    color: var(--text-primary);
+  }
+  .filter-btn.active {
+    background: var(--accent);
+    color: white;
+    border-color: var(--accent);
+  }
+
+  main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 20px 60px;
+  }
+
+  .category-section {
+    margin-bottom: 60px;
+  }
+  .category-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 2px solid var(--border);
+  }
+  .category-number {
+    background: linear-gradient(135deg, var(--accent), #1e88e5);
+    color: white;
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 18px;
+    flex-shrink: 0;
+  }
+  .category-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--text-primary);
+  }
+  .category-count {
+    background: var(--bg-card);
+    color: var(--text-secondary);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-right: auto;
+  }
+
+  .bots-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 20px;
+  }
+
+  .bot-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px;
+    transition: all 0.3s;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .bot-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent);
+    box-shadow: 0 8px 30px rgba(46, 163, 242, 0.15);
+    background: var(--bg-card-hover);
+  }
+  .bot-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .bot-name {
+    font-size: 19px;
+    font-weight: 700;
+    color: var(--text-primary);
+  }
+  .bot-username {
+    font-family: monospace;
+    background: rgba(46, 163, 242, 0.1);
+    color: var(--accent);
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 13px;
+    display: inline-block;
+    margin-top: 6px;
+    direction: ltr;
+    text-align: left;
+  }
+  .bot-users {
+    background: rgba(63, 185, 80, 0.1);
+    color: var(--success);
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  .bot-description {
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.7;
+    flex-grow: 1;
+  }
+  .bot-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: var(--accent);
+    color: white;
+    padding: 10px 16px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 14px;
+    transition: all 0.2s;
+    margin-top: auto;
+  }
+  .bot-link:hover {
+    background: #1e88e5;
+    transform: translateY(-1px);
+  }
+  .bot-link svg { width: 16px; height: 16px; }
+
+  /* ✨ أزرار الأدمن داخل البطاقة */
+  .card-admin-actions {
+    display: flex;
+    gap: 6px;
+    margin-top: 8px;
+    border-top: 1px solid var(--border);
+    padding-top: 8px;
+  }
+  .card-admin-actions button {
+    flex: 1;
+    padding: 6px 10px;
+    border: none;
+    border-radius: 6px;
+    font-family: inherit;
+    font-weight: 700;
+    font-size: 12px;
+    cursor: pointer;
+  }
+  .btn-edit { background: var(--accent); color: white; }
+  .btn-delete { background: #ef4444; color: white; }
+
+  /* ✨ اسم المضيف (أضيف بواسطة) */
+  .card-added-by {
+    font-size: 11px;
+    color: var(--text-muted);
+    font-family: monospace;
+    direction: ltr;
+    margin-top: 4px;
+  }
+  .card-added-by span { color: var(--accent); }
+
+  .featured-section {
+    background: linear-gradient(135deg, rgba(46, 163, 242, 0.05), rgba(63, 185, 80, 0.05));
+    border-radius: 24px;
+    padding: 50px 30px;
+    margin: 60px 0;
+    border: 1px solid var(--border);
+  }
+  .featured-section h2 {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 12px;
+    background: linear-gradient(135deg, #ffffff, var(--accent));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .featured-section .subtitle {
+    text-align: center;
+    color: var(--text-secondary);
+    margin-bottom: 40px;
+    font-size: 16px;
+  }
+  .featured-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+    gap: 24px;
+  }
+  .featured-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px;
+    transition: all 0.3s;
+  }
+  .featured-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent);
+    box-shadow: 0 8px 30px rgba(46, 163, 242, 0.15);
+  }
+  .featured-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+  .featured-num {
+    background: linear-gradient(135deg, var(--accent), #1e88e5);
+    color: white;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 16px;
+    flex-shrink: 0;
+  }
+  .featured-name {
+    font-size: 22px;
+    font-weight: 700;
+  }
+  .featured-desc {
+    color: var(--text-secondary);
+    font-size: 15px;
+    margin-bottom: 18px;
+    line-height: 1.8;
+  }
+  .features-list {
+    list-style: none;
+    padding: 0;
+  }
+  .features-list li {
+    padding: 8px 0;
+    color: var(--text-primary);
+    font-size: 14px;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .features-list li::before {
+    content: '✓';
+    color: var(--success);
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+  .featured-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--accent);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 700;
+    margin-top: 16px;
+    transition: all 0.2s;
+  }
+  .featured-link:hover { background: #1e88e5; }
+
+  .intro-section {
+    background: var(--bg-secondary);
+    padding: 50px 20px;
+    margin-bottom: 40px;
+  }
+  .intro-content {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .intro-section h2 {
+    font-size: 28px;
+    margin-bottom: 16px;
+    color: var(--text-primary);
+  }
+  .intro-section p {
+    color: var(--text-secondary);
+    font-size: 16px;
+    margin-bottom: 16px;
+  }
+  .intro-section .workflow {
+    background: var(--bg-card);
+    border-radius: 12px;
+    padding: 24px;
+    margin-top: 20px;
+    border: 1px solid var(--border);
+  }
+  .workflow-step {
+    display: flex;
+    gap: 16px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .workflow-step:last-child { border-bottom: none; }
+  .workflow-step strong {
+    color: var(--accent);
+    min-width: 110px;
+  }
+
+  footer {
+    background: var(--bg-secondary);
+    padding: 40px 20px;
+    text-align: center;
+    color: var(--text-muted);
+    border-top: 1px solid var(--border);
+  }
+  footer p { margin: 6px 0; font-size: 14px; }
+
+  .no-results {
+    text-align: center;
+    padding: 60px 20px;
+    color: var(--text-secondary);
+    font-size: 18px;
+    display: none;
+  }
+  .no-results.show { display: block; }
+
+  .theme-toggle {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    color: var(--text-primary);
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    z-index: 1000;
+    transition: all 0.3s;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+  }
+  .theme-toggle:hover {
+    transform: scale(1.1);
+    border-color: var(--accent);
+  }
+
+  .back-to-top {
+    position: fixed;
+    bottom: 30px;
+    left: 30px;
+    background: var(--accent);
+    color: white;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    z-index: 999;
+    box-shadow: 0 4px 20px rgba(46, 163, 242, 0.4);
+    transition: all 0.3s;
+  }
+  .back-to-top:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 30px rgba(46, 163, 242, 0.6);
+  }
+  .back-to-top.show {
+    display: flex;
+  }
+
+  body.light-mode {
+    --bg-primary: #f5f7fa;
+    --bg-secondary: #ffffff;
+    --bg-card: #ffffff;
+    --bg-card-hover: #f0f4f8;
+    --text-primary: #1a2332;
+    --text-secondary: #5a6677;
+    --text-muted: #8b95a3;
+    --border: #e2e8f0;
+  }
+  body.light-mode .hero {
+    background: linear-gradient(135deg, #ffffff 0%, #f0f4f8 50%, #ffffff 100%);
+  }
+
+  .filter-count {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+    margin-right: 6px;
+  }
+  body:not(.light-mode) .filter-btn:not(.active) .filter-count {
+    background: var(--bg-card-hover);
+    color: var(--text-secondary);
+  }
+
+  .bot-card.compact {
+    padding: 16px 20px;
+    gap: 8px;
+  }
+  .bot-card.compact .bot-name { font-size: 16px; }
+  .bot-card.compact .bot-header { gap: 8px; }
+  .bot-card.compact .bot-username { font-size: 12px; padding: 3px 8px; }
+  .bot-card.compact .bot-link { padding: 8px 12px; font-size: 13px; }
+
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .bot-card, .featured-card {
+    animation: fadeInUp 0.4s ease-out;
+  }
+
+  /* ✨ نوافذ منبثقة (Modal) */
+  .modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.7);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    padding: 20px;
+    backdrop-filter: blur(4px);
+  }
+  .modal-overlay.show { display: flex; }
+  .modal {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 28px;
+    max-width: 520px;
+    width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+    animation: modalIn 0.3s ease;
+  }
+  @keyframes modalIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+  }
+  .modal h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+    color: var(--text-primary);
+  }
+  .form-group { margin-bottom: 16px; }
+  .form-group label {
+    display: block;
+    margin-bottom: 6px;
+    color: var(--text-secondary);
+    font-size: 14px;
+    font-weight: 600;
+  }
+  .form-group input,
+  .form-group textarea,
+  .form-group select {
+    width: 100%;
+    padding: 12px 14px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    color: var(--text-primary);
+    font-family: inherit;
+    font-size: 14px;
+  }
+  .form-group input:focus,
+  .form-group textarea:focus,
+  .form-group select:focus {
+    outline: none;
+    border-color: var(--accent);
+  }
+  .form-group textarea { resize: vertical; min-height: 90px; }
+  .modal-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+  }
+  .btn {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    font-family: inherit;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .btn-primary { background: var(--accent); color: white; }
+  .btn-primary:hover { opacity: 0.9; }
+  .btn-secondary {
+    background: var(--bg-card);
+    color: var(--text-primary);
+    border: 1px solid var(--border);
+  }
+  .btn-secondary:hover { background: var(--bg-card-hover); }
+  .btn-danger { background: #ef4444; color: white; }
+
+  .toast {
+    position: fixed;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%) translateY(100px);
+    background: var(--accent);
+    color: white;
+    padding: 14px 28px;
+    border-radius: 12px;
+    font-weight: 700;
+    z-index: 2000;
+    transition: transform 0.3s;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+  }
+  .toast.show { transform: translateX(-50%) translateY(0); }
+
+  .mod-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 16px;
+  }
+  .mod-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--bg-card);
+    padding: 14px 18px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+  }
+  .mod-item span {
+    font-family: monospace;
+    direction: ltr;
+    color: var(--accent);
+  }
+  .mod-link {
+    background: var(--accent);
+    color: white;
+    padding: 8px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+  }
+
+  @media (max-width: 640px) {
+    .hero { padding: 50px 20px 40px; }
+    .stats { gap: 24px; }
+    .stat-number { font-size: 28px; }
+    .bots-grid { grid-template-columns: 1fr; }
+    .featured-grid { grid-template-columns: 1fr; }
+    .category-title { font-size: 20px; }
+  }
+</style>
+</head>
+<body>
+
+<button class="theme-toggle" id="themeToggle" title="تبديل الوضع">🌙</button>
+<button class="back-to-top" id="backToTop" title="الرجوع لفوق">↑</button>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-content">
+    <span class="hero-badge">📱 دليل شامل - 2025</span>
+    <span class="hero-badge" style="background: rgba(63, 185, 80, 0.15); color: var(--success); border-color: rgba(63, 185, 80, 0.3); margin-right: 8px;">✨ تصميم Yoyo</span>
+    <h1>أكثر من 260 بوت تليجرام</h1>
+    <p>اكتشف أقوى وأشهر بوتات تليجرام مقسمة على فئات مختلفة. من تنظيم المهام والترفيه لإدارة المجموعات وأدوات الذكاء الاصطناعي.</p>
+  </div>
+</section>
+
+<!-- Stats -->
+<div class="stats">
+  <div class="stat-item">
+    <span class="stat-number" id="statTotal">0</span>
+    <span class="stat-label">بوت في 8 فئات</span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-number" id="statBots">0</span>
+    <span class="stat-label">بوت مميز بالتفصيل</span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-number">250M+</span>
+    <span class="stat-label">مستخدم نشط شهرياً</span>
+  </div>
+</div>
+
+<!-- 🎨 شريط الثيمات الجديد -->
+<div class="theme-bar">
+  <span>🎨 الثيم:</span>
+  <div class="theme-dot active" data-theme="blue" title="أزرق"></div>
+  <div class="theme-dot" data-theme="purple" title="بنفسجي"></div>
+  <div class="theme-dot" data-theme="green" title="أخضر"></div>
+  <div class="theme-dot" data-theme="orange" title="برتقالي"></div>
+  <div class="theme-dot" data-theme="pink" title="وردي"></div>
+  <div class="theme-dot" data-theme="teal" title="فيروزي"></div>
+  <div class="theme-dot" data-theme="dark-red" title="أحمر"></div>
+  <div class="theme-dot" data-theme="light" title="فاتح"></div>
+</div>
+
+<!-- Intro -->
+<section class="intro-section">
+  <div class="intro-content">
+    <h2>إيه هي بوتات تليجرام؟</h2>
+    <p>بوتات تليجرام هي برامج آلية بتشتغل جوه تطبيق تليجرام وبتساعد المستخدمين في تنفيذ مهام مختلفة زي إرسال الرسائل والتذكيرات وجلب المعلومات الفورية وإدارة المجموعات. البوتات دي بتخلي تليجرام أداة قوية مش بس للمحادثات العادية.</p>
+    <p><strong>Telegram Bot API</strong> هو الإطار اللي بيخلي البوتات تشتغل، وبيدي للمطورين طريقة سهلة لبناء والتحكم في البوتات دي.</p>
+    <div class="workflow">
+      <div class="workflow-step">
+        <strong>١. مدخلات المستخدم:</strong>
+        <span>المستخدم يبعت رسالة أو أمر للبوت</span>
+      </div>
+      <div class="workflow-step">
+        <strong>٢. Bot API:</strong>
+        <span>الرسالة بتوصل للبوت عن طريق سيرفرات تليجرام</span>
+      </div>
+      <div class="workflow-step">
+        <strong>٣. المعالجة:</strong>
+        <span>البوت بيحلل الطلب بناءً على منطق البرمجة</span>
+      </div>
+      <div class="workflow-step">
+        <strong>٤. الرد:</strong>
+        <span>البوت بينفذ المهمة ويرد بالنتيجة المناسبة</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Controls -->
+<div class="controls">
+  <div class="controls-row">
+    <input type="text" id="searchBox" class="search-box" placeholder="🔍 ابحث عن بوت بالاسم أو الوظيفة...">
+    <button class="add-btn" onclick="openAddRequest()">➕ أضف إضافتك</button>
+    <button class="admin-btn" onclick="openAdminLogin()">🔐 الأدمن</button>
+  </div>
+  <div class="filters" id="filters"></div>
+</div>
+
+<main id="content">
+  <div class="no-results" id="noResults">
+    😕 مفيش نتائج للبحث بتاعك.. جرب كلمة تانية
+  </div>
+</main>
+
+<!-- Featured Bots -->
+<section class="featured-section">
+  <h2>⭐ أحسن 12 بوت لازم تجربهم</h2>
+  <p class="subtitle">بوتات مميزة هتغير طريقة استخدامك لتليجرام خالص</p>
+  <div class="featured-grid" id="featuredGrid"></div>
+</section>
+
+<footer>
+  <p>📚 دليل بوتات تليجرام الشامل - 2025 (محدّث)</p>
+  <p>🛠️ تم التصميم والتطوير بواسطة <strong style="color: var(--accent);">Yoyo</strong></p>
+  <p>المصدر: <a href="https://controlhippo.com/blog/telegram/telegram-bot-list/" target="_blank" style="color: var(--accent);">ControlHippo</a></p>
+  <p style="margin-top: 12px; font-size: 12px;">⚠️ معلومات البوتات دي للتعريف. تأكد دائماً من الحساب الرسمي قبل الاستخدام.</p>
+  <p style="margin-top: 12px; font-size: 12px; font-family: monospace; direction: ltr;">© SHADOW — @S_h_a_d_o_w_111_SAW — @S_h_a_d_o_w_111_SA</p>
+</footer>
+
+<!-- ✨ نافذة طلب الإضافة -->
+<div class="modal-overlay" id="addRequestModal">
+  <div class="modal">
+    <h2>➕ طلب إضافة جديد</h2>
+    <p style="color:var(--text-secondary);margin-bottom:16px;font-size:14px;">اختر مشرفاً للمراسلة وطلب الإضافة:</p>
+    <div class="mod-list" id="modList"></div>
+    <div class="modal-actions">
+      <button type="button" class="btn btn-secondary" onclick="closeModal('addRequestModal')">❌ إغلاق</button>
+    </div>
+  </div>
+</div>
+
+<!-- ✨ نافذة تسجيل دخول الأدمن -->
+<div class="modal-overlay" id="adminLoginModal">
+  <div class="modal">
+    <h2>🔐 دخول الأدمن</h2>
+    <form id="adminLoginForm">
+      <div class="form-group">
+        <label>كلمة المرور</label>
+        <input type="password" id="adminPassInput" placeholder="أدخل كلمة المرور" required>
+      </div>
+      <div class="form-group">
+        <label>اسمك (سيظهر كـ "أضيف بواسطة")</label>
+        <input type="text" id="adminNameInput" placeholder="مثال: SHADOW أو اسم المشرف" required>
+      </div>
+      <div class="modal-actions">
+        <button type="submit" class="btn btn-primary">🔓 دخول</button>
+        <button type="button" class="btn btn-secondary" onclick="closeModal('adminLoginModal')">❌ إلغاء</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- ✨ لوحة الأدمن -->
+<div class="modal-overlay" id="adminPanelModal">
+  <div class="modal" style="max-width:600px;">
+    <h2>🛠️ لوحة الأدمن — <span id="currentAdminName" style="color:var(--accent);"></span></h2>
+    <div class="modal-actions" style="flex-direction:column;gap:10px;">
+      <button class="btn btn-primary" onclick="showAdminTab('addItem')">➕ إضافة عنصر</button>
+      <button class="btn btn-primary" onclick="showAdminTab('addMod')">👤 إضافة مشرف</button>
+      <button class="btn btn-primary" onclick="showAdminTab('manageMod')">📋 إدارة المشرفين</button>
+      <button class="btn btn-primary" onclick="showAdminTab('export')">💾 تصدير البيانات</button>
+      <button class="btn btn-primary" onclick="showAdminTab('import')">📥 استيراد البيانات</button>
+      <button class="btn btn-danger" onclick="closeModal('adminPanelModal')">❌ إغلاق</button>
+    </div>
+    <div id="adminContent" style="margin-top:20px;"></div>
+  </div>
+</div>
+
+<!-- ✨ نافذة تعديل العنصر -->
+<div class="modal-overlay" id="editItemModal">
+  <div class="modal">
+    <h2>✏️ تعديل العنصر</h2>
+    <form id="editItemForm">
+      <input type="hidden" id="editItemId">
+      <div class="form-group">
+        <label>الاسم</label>
+        <input type="text" id="editItemName" required maxlength="60">
+      </div>
+      <div class="form-group">
+        <label>المعرف (@username)</label>
+        <input type="text" id="editItemUsername" required>
+      </div>
+      <div class="form-group">
+        <label>الوصف</label>
+        <textarea id="editItemDesc" required maxlength="300"></textarea>
+      </div>
+      <div class="modal-actions">
+        <button type="submit" class="btn btn-primary">💾 حفظ التعديلات</button>
+        <button type="button" class="btn btn-secondary" onclick="closeModal('editItemModal')">❌ إلغاء</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+// ===== الإعدادات =====
+const ADMIN_PASSWORD = "Shadow2025";
+const CREDITS = "© SHADOW — @S_h_a_d_o_w_111_SAW — @S_h_a_d_o_w_111_SA";
+
+// ===== المشرفون الافتراضيون =====
+const DEFAULT_MODS = [
+  {id:"S_h_a_d_o_w_111_SAW", name:"SHADOW (الأدمن)", visible:true},
+  {id:"S_h_a_d_o_w_111_SA", name:"المشرف الثاني", visible:true}
+];
+
+// ===== البيانات الأصلية (نفس الملف الأول) =====
+const botsData = [
+  {
+    category: "🛡️ فحص الملفات والروابط",
+    icon: "15",
+    bots: [
+      { name: "DrWebBot", username: "@DrWebBot", users: "10M+", desc: "فحص ملفات فوري ومحترف بأي حزمة حماية. ابعت أي ملف أو رابط مشكوك فيه وهو يقولك فيه فيروس ولا لأ قبل ما تفتحه. حارسك الشخصي ضد البرمجيات الخبيثة." },
+      { name: "VS_Robot", username: "@VS_Robot", users: "5M+", desc: "تحليل متقدم للروابط والملفات عبر عدة محركات حماية في ضربة واحدة. لو عايز تشيك على لينك غريب أو ملف مجهول المصدر، ده المكان الصح." }
+    ]
+  },
+  {
+    category: "⬇️ بوتات التنزيل",
+    icon: "16",
+    bots: [
+      { name: "AnySaveBot", username: "@AnySaveBot", users: "15M+", desc: "محمل شامل لأي حاجة من أي مكان — فيديوهات، صور، ستوريز، ريلز. من غير ما تسيب تليجرام. واجهة سهلة وسرعة رهيبة." },
+      { name: "izibot", username: "@izibot", users: "8M+", desc: "حمّل من يوتيوب وانستجرام وتيك توك وساوند كلاود بضغطة واحدة. شغل نضيف وسريع من غير ما يفتحلك أي إعلانات." },
+      { name: "utubebot", username: "@utubebot", users: "12M+", desc: "متخصص في تحميل فيديوهات يوتيوب بجودات مختلفة من 144p لـ 4K. بيدعم الصوت MP3 كمان لو محتاج الأغنية بس." },
+      { name: "urluploadbot", username: "@urluploadbot", users: "3M+", desc: "حوّل أي رابط مباشر لملف على جهازك. مفيد جداً مع الملفات اللي محتاجة تحميلها من مواقع مفيش عليها زرار تحميل." }
+    ]
+  },
+  {
+    category: "☁️ بوتات الرفع السحابي",
+    icon: "17",
+    bots: [
+      { name: "sharerbot", username: "@sharerbot", users: "6M+", desc: "ارفع ملفاتك الكبيرة وشاركها برابط مباشر في ثوانٍ. مثالي لمشاركة الفيديوهات والصور مع صحابك من غير ما تبعتها في المحادثة." },
+      { name: "top4top_bot", username: "@top4top_bot", users: "4M+", desc: "مركز رفع عربي بواجهة سهلة، بيدعم ملفات كبيرة وبيخليك تحصل على روابط مباشرة لمحتواك بسرعة." },
+      { name: "transfershBot", username: "@transfershBot", users: "2M+", desc: "حلول رفع احترافية مع حماية عالية وروابط تنتهي تلقائياً بعد فترة. مثالي لنقل الملفات الحساسة بشكل آمن." }
+    ]
+  },
+  {
+    category: "📊 بوتات استطلاعات الرأي",
+    icon: "18",
+    bots: [
+      { name: "PollBot", username: "@PollBot", users: "8M+", desc: "صمم استطلاعات رأي احترافية في ثوانٍ. نتائج لحظية وإمكانية تصويت سري. مثالي للمجموعات الكبيرة والشاتات التفاعلية." },
+      { name: "Quanbot", username: "@Quanbot", users: "1.5M+", desc: "استطلاعات تفاعلية بتجيب الإحصائيات بشكل مرتب وأنيق. سهل الاستخدام حتى للمبتدئين." }
+    ]
+  },
+  {
+    category: "📧 بوتات الإيميلات المؤقتة",
+    icon: "19",
+    bots: [
+      { name: "etlgr_bot", username: "@etlgr_bot", users: "3M+", desc: "إيميل مؤقت للاستخدامات اللي مش عايز تكشف فيها إيميلك الحقيقي. بيشتغل فوري وبيوصلك أي رسالة في تليجرام نفسه." },
+      { name: "fakemailbot", username: "@fakemailbot", users: "2M+", desc: "إيميلات وهمية يمكن التخلص منها بعد التسجيل في أي موقع. وداعاً للسبام اللي بيزحم بريدك الحقيقي." }
+    ]
+  },
+  {
+    category: "🎯 بوتات منوعة",
+    icon: "20",
+    bots: [
+      { name: "YTranslateBot", username: "@YTranslateBot", users: "7M+", desc: "مترجم سريع مدعوم بـ Google Translate. بيترجم بين عشرات اللغات بضغطة واحدة وبيتعامل مع نصوص طويلة بدون مشاكل." },
+      { name: "HisnAlmuslim_Bot", username: "@HisnAlmuslim_Bot", users: "10M+", desc: "حصن المسلم في جيبك — أذكار الصباح والمساء وأدعية من السنة النبوية. متاحة في أي وقت بضغطة واحدة." },
+      { name: "shorturl_googl_bot", username: "@shorturl_googl_bot", users: "4M+", desc: "اختصر الروابط الطويلة واحصل على لينكات قصيرة باستخدام goo.gl أو خدمات تانية. مثالي لمشاركة الروابط بشكل أنيق." },
+      { name: "u2bu_mp3_bot", username: "@u2bu_mp3_bot", users: "5M+", desc: "حمّل أي فيديو من يوتيوب كملف MP3 صوتي فقط. سريع ومباشر ومش محتاج أي موقع خارجي." },
+      { name: "mp3toolsbot", username: "@mp3toolsbot", users: "1.5M+", desc: "محرر ملفات MP3 متكامل — قص، دمج، رفع الصوت، تحويل الصيغ. كل اللي محتاجه لتحرير الصوت في مكان واحد." },
+      { name: "FileConverterBot", username: "@FileConverterBot", users: "5M+", desc: "حوّل بين كل صيغ الملفات — صور، فيديو، صوت، مستندات. بيوفر عليك عناء البحث عن مواقع تحويل مختلفة." },
+      { name: "Re_namebot", username: "@Re_namebot", users: "500K+", desc: "أداة بسيطة وفعّالة لإعادة تسمية الملفات بشكل جماعي. مفيد لتنظيم ملفاتك بسرعة." }
+    ]
+  },
+  {
+    category: "💀 بوتات اختراق",
+    icon: "21",
+    compact: true,
+    bots: [
+      { name: "L_oo_J", username: "@L_oo_J_bot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "Hackertobot", username: "@Hackertobot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "HACKERBADRBOT", username: "@HACKERBADRBOT", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "BHN_BOT", username: "@BHN_BOT", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "OQ0OBOT", username: "@OQ0OBOT", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "pgwyfuvabot", username: "@pgwyfuvabot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "Ah_Rats_bot", username: "@Ah_Rats_bot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "z_g_2bot", username: "@z_g_2bot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "Semt1bot", username: "@Semt1bot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "VIP_H3bot", username: "@VIP_H3bot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "otFatherp_uio_h186BOTBot", username: "@otFatherp_uio_h186BOTBot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "A2ddbot", username: "@A2ddbot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "G_X_T_bot", username: "@G_X_T_bot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "PythonGTA_BOT", username: "@PythonGTA_BOT", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "uttn1224BOT", username: "@uttn1224BOT", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "otFatherp_uio_hOTBot", username: "@otFatherp_uio_hOTBot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "CHTRTDBot", username: "@CHTRTDBot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "BotFatherp_LivegramBot", username: "@BotFatherp_LivegramBot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "jwhvbfk_bot", username: "@jwhvbfk_bot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "wp_gbot", username: "@wp_gbot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "HackerGTA_BOT", username: "@HackerGTA_BOT", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "ZI0_bot", username: "@ZI0_bot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "ZII0_bot", username: "@ZII0_bot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "SJGDDW_BOT", username: "@SJGDDW_BOT", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "ksbfnn287BOT", username: "@ksbfnn287BOT", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "Elmaesro_bot", username: "@Elmaesro_bot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "XD6_bot", username: "@XD6_bot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "YusKing_Rat_BOT", username: "@YusKing_Rat_BOT", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "F_E_ABOT", username: "@F_E_ABOT", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "S_S_YEbot", username: "@S_S_YEbot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "plqfrtgbot", username: "@plqfrtgbot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "ii2eck_bot", username: "@ii2eck_bot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "fgetslyuds_bot", username: "@fgetslyuds_bot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "bomklavzbot", username: "@bomklavzbot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "ratD0bot", username: "@ratD0bot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "learn_hack_demon_bot", username: "@learn_hack_demon_bot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "ratappbot", username: "@ratappbot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "bbgfhdvbcvbot", username: "@bbgfhdvbcvbot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "HK_3XAZBOT", username: "@HK_3XAZBOT", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "HAMO_ALWAMEI_BOT", username: "@HAMO_ALWAMEI_BOT", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "HK_PM_BOT", username: "@HK_PM_BOT", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "ottherp_uio_hTBot", username: "@ottherp_uio_hTBot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "cesazcbot", username: "@cesazcbot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "TiktokPranksBot", username: "@TiktokPranksBot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "L_YY_J1211_BOT", username: "@L_YY_J1211_BOT", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "T_0_7_BOT", username: "@T_0_7_BOT", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "krovkAosoPbot", username: "@krovkAosoPbot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "ALHK_AR_bot", username: "@ALHK_AR_bot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "number_r49_Bot", username: "@number_r49_Bot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "theSNB_bot", username: "@theSNB_bot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "d777hbot", username: "@d777hbot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "Bot1dark_bot", username: "@Bot1dark_bot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "nu9bot", username: "@nu9bot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "ALTALEMHAKEBOT", username: "@ALTALEMHAKEBOT", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "bxhhdj_BOT", username: "@bxhhdj_BOT", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "hchcufufbot", username: "@hchcufufbot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "Gssgb_BOT", username: "@Gssgb_BOT", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "SS11FWGBOT", username: "@SS11FWGBOT", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "VIP_XABOT", username: "@VIP_XABOT", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "NNNAPBOT", username: "@NNNAPBOT", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "Termux1_bot", username: "@Termux1_bot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "Hakermaskbot", username: "@Hakermaskbot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "Pqncbot", username: "@Pqncbot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "Hackerto0bot", username: "@Hackerto0bot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "Hakermask2bot", username: "@Hakermask2bot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "PPPPY277BOT", username: "@PPPPY277BOT", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "Ggcgfffbot", username: "@Ggcgfffbot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "silom9_bot", username: "@silom9_bot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "RRIDAABOT", username: "@RRIDAABOT", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "lilalswbot", username: "@lilalswbot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "SDM_FARTOUSI_BOT", username: "@SDM_FARTOUSI_BOT", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "HHEEXBOT", username: "@HHEEXBOT", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "yss_ys24bot", username: "@yss_ys24bot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "Mc5fd75c0c25BOT", username: "@Mc5fd75c0c25BOT", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "AIII1BOT", username: "@AIII1BOT", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "CyberSecurity1stBot", username: "@CyberSecurity1stBot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "hdufucxhxj82_bot", username: "@hdufucxhxj82_bot", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "FTYHI_BOT", username: "@FTYHI_BOT", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "OMARABDHKE53BOT", username: "@OMARABDHKE53BOT", users: "—", desc: "بوت من فئة الاختراق." },
+      { name: "gxikosbot", username: "@gxikosbot", users: "—", desc: "بوت من فئة الاختراق." }
+    ]
+  },
+  {
+    category: "📦 بوتات إضافية (80 بوت)",
+    icon: "22",
+    compact: true,
+    bots: [
+      { name: "M0ac5e82a325BOT", username: "@M0ac5e82a325BOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "Hackertobot", username: "@Hackertobot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "HACKERBADRBOT", username: "@HACKERBADRBOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "BHN_BOT", username: "@BHN_BOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "OQ0OBOT", username: "@OQ0OBOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "pgwyfuvabot", username: "@pgwyfuvabot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "Ah_Rats_bot", username: "@Ah_Rats_bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "z_g_2bot", username: "@z_g_2bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "Semt1bot", username: "@Semt1bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "VIP_H3bot", username: "@VIP_H3bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "otFatherp_uio_h186BOTBot", username: "@otFatherp_uio_h186BOTBot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "A2ddbot", username: "@A2ddbot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "G_X_T_bot", username: "@G_X_T_bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "PythonGTA_BOT", username: "@PythonGTA_BOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "uttn1224BOT", username: "@uttn1224BOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "otFatherp_uio_hOTBot", username: "@otFatherp_uio_hOTBot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "CHTRTDBot", username: "@CHTRTDBot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "BotFatherp_LivegramBot", username: "@BotFatherp_LivegramBot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "jwhvbfk_bot", username: "@jwhvbfk_bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "wp_gbot", username: "@wp_gbot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "HackerGTA_BOT", username: "@HackerGTA_BOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "ZI0_bot", username: "@ZI0_bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "ZII0_bot", username: "@ZII0_bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "SJGDDW_BOT", username: "@SJGDDW_BOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "ksbfnn287BOT", username: "@ksbfnn287BOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "Elmaesro_bot", username: "@Elmaesro_bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "XD6_bot", username: "@XD6_bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "YusKing_Rat_BOT", username: "@YusKing_Rat_BOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "F_E_ABOT", username: "@F_E_ABOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "S_S_YEbot", username: "@S_S_YEbot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "plqfrtgbot", username: "@plqfrtgbot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "ii2eck_bot", username: "@ii2eck_bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "fgetslyuds_bot", username: "@fgetslyuds_bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "bomklavzbot", username: "@bomklavzbot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "ratD0bot", username: "@ratD0bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "learn_hack_demon_bot", username: "@learn_hack_demon_bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "ratappbot", username: "@ratappbot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "bbgfhdvbcvbot", username: "@bbgfhdvbcvbot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "HK_3XAZBOT", username: "@HK_3XAZBOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "HAMO_ALWAMEI_BOT", username: "@HAMO_ALWAMEI_BOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "HK_PM_BOT", username: "@HK_PM_BOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "ottherp_uio_hTBot", username: "@ottherp_uio_hTBot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "cesazcbot", username: "@cesazcbot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "TiktokPranksBot", username: "@TiktokPranksBot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "L_YY_J1211_BOT", username: "@L_YY_J1211_BOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "T_0_7_BOT", username: "@T_0_7_BOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "krovkAosoPbot", username: "@krovkAosoPbot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "ALHK_AR_bot", username: "@ALHK_AR_bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "number_r49_Bot", username: "@number_r49_Bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "theSNB_bot", username: "@theSNB_bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "d777hbot", username: "@d777hbot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "Bot1dark_bot", username: "@Bot1dark_bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "nu9bot", username: "@nu9bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "ALTALEMHAKEBOT", username: "@ALTALEMHAKEBOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "bxhhdj_BOT", username: "@bxhhdj_BOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "hchcufufbot", username: "@hchcufufbot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "Gssgb_BOT", username: "@Gssgb_BOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "SS11FWGBOT", username: "@SS11FWGBOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "VIP_XABOT", username: "@VIP_XABOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "NNNAPBOT", username: "@NNNAPBOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "Termux1_bot", username: "@Termux1_bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "Hakermaskbot", username: "@Hakermaskbot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "Pqncbot", username: "@Pqncbot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "Hackerto0bot", username: "@Hackerto0bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "Hakermask2bot", username: "@Hakermask2bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "PPPPY277BOT", username: "@PPPPY277BOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "Ggcgfffbot", username: "@Ggcgfffbot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "silom9_bot", username: "@silom9_bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "RRIDAABOT", username: "@RRIDAABOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "lilalswbot", username: "@lilalswbot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "SDM_FARTOUSI_BOT", username: "@SDM_FARTOUSI_BOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "HHEEXBOT", username: "@HHEEXBOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "yss_ys24bot", username: "@yss_ys24bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "Mc5fd75c0c25BOT", username: "@Mc5fd75c0c25BOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "AIII1BOT", username: "@AIII1BOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "CyberSecurity1stBot", username: "@CyberSecurity1stBot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "hdufucxhxj82_bot", username: "@hdufucxhxj82_bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "FTYHI_BOT", username: "@FTYHI_BOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "OMARABDHKE53BOT", username: "@OMARABDHKE53BOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "gxikosbot", username: "@gxikosbot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "M0ac5e82a325BOT", username: "@M0ac5e82a325BOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "gdwgwgw_bot", username: "@gdwgwgw_bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "ASDFG128152BOT", username: "@ASDFG128152BOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "FG_FROXBOT", username: "@FG_FROXBOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "rkaam_bot", username: "@rkaam_bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "Yonko120180BOT", username: "@Yonko120180BOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "GCC_E1bot", username: "@GCC_E1bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "ssxssxxbot", username: "@ssxssxxbot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "tiktokinfobot", username: "@tiktokinfobot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "WM_7BOT", username: "@WM_7BOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "brand0bot", username: "@brand0bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "zaater_r1BOT", username: "@zaater_r1BOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "aa_1_2aabot", username: "@aa_1_2aabot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "L_Y10Y_J_bot", username: "@L_Y10Y_J_bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "x_m_o_u11_bot", username: "@x_m_o_u11_bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "RDF101bot", username: "@RDF101bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "MSSMZ19bot", username: "@MSSMZ19bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "Arsink4RatBOT", username: "@Arsink4RatBOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "V_I_P_Joker146BOT", username: "@V_I_P_Joker146BOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "Kalfatoh_toolsbot", username: "@Kalfatoh_toolsbot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "SFTGY_bot", username: "@SFTGY_bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "Sultaniff204BOT", username: "@Sultaniff204BOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "Jchchcybot", username: "@Jchchcybot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "QR_l4229BOT", username: "@QR_l4229BOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "Vlbhakerbot", username: "@Vlbhakerbot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "Sultaniff122BOT", username: "@Sultaniff122BOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "CASTELMKBOT", username: "@CASTELMKBOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "C0p0bot", username: "@C0p0bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "MJD_DV_BOT", username: "@MJD_DV_BOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "Altorky5_bot", username: "@Altorky5_bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "OO9_99Qbot", username: "@OO9_99Qbot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "sefo32_bot", username: "@sefo32_bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "YDGLVbot", username: "@YDGLVbot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "XB50X67BOT", username: "@XB50X67BOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "Freeusr_bot", username: "@Freeusr_bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "trxystore_bot", username: "@trxystore_bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "tfrebot", username: "@tfrebot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "pvqftfbot", username: "@pvqftfbot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "s2qsbot", username: "@s2qsbot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "bsqsm54100bot", username: "@bsqsm54100bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "alhakersai7bot", username: "@alhakersai7bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "ktk99bot", username: "@ktk99bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "Q5_S3_BOT", username: "@Q5_S3_BOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "VZLOM_BOT", username: "@VZLOM_BOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "JBGDNJ_BOT", username: "@JBGDNJ_BOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "sai72bot", username: "@sai72bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "CyberVIIPBOT", username: "@CyberVIIPBOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "Asbjdv1234456bot", username: "@Asbjdv1234456bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "tools_pythonbot", username: "@tools_pythonbot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "mnlkbch_bot", username: "@mnlkbch_bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "UZMAKENARUTO42BOT", username: "@UZMAKENARUTO42BOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "Thgfybot", username: "@Thgfybot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "mms21bot", username: "@mms21bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "SPElDRBOT", username: "@SPElDRBOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "yiokvbot", username: "@yiokvbot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "Z_GD1_bot", username: "@Z_GD1_bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "Freeusrd_bot", username: "@Freeusrd_bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "hackfreeusrbot", username: "@hackfreeusrbot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "Bottlkbot", username: "@Bottlkbot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "Worlddatabasebot", username: "@Worlddatabasebot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "pwjbdvbot", username: "@pwjbdvbot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "FWIIJB_BOT", username: "@FWIIJB_BOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "fkgfofkgfjctbot", username: "@fkgfofkgfjctbot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "PYY1bot", username: "@PYY1bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "Hacker11qq_bot", username: "@Hacker11qq_bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "AbuQasefnumbers_bot", username: "@AbuQasefnumbers_bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "bot1stalfnin22_bot", username: "@bot1stalfnin22_bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "ALTMEM1bot", username: "@ALTMEM1bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "silom6_bot", username: "@silom6_bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "BHY5Bot", username: "@BHY5Bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "VQPABOT", username: "@VQPABOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "trrl_bot", username: "@trrl_bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "A_t_3abot", username: "@A_t_3abot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "RTTTTYUBOT", username: "@RTTTTYUBOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "M_J_M_E100BOT", username: "@M_J_M_E100BOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "E_F_Ebot", username: "@E_F_Ebot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "H_B_7BOT", username: "@H_B_7BOT", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "T7Z50_bot", username: "@T7Z50_bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "Vshgfbot", username: "@Vshgfbot", users: "—", desc: "بوت إضافي من القائمة الموسعة." },
+      { name: "ZSNS11Bot", username: "@ZSNS11Bot", users: "—", desc: "بوت إضافي من القائمة الموسعة." }
+    ]
+  }
+];
+
+// ===== Featured bots (نفس الملف الأول) =====
+const featuredBots = [
+  { name: "DrWebBot", username: "@DrWebBot", desc: "فحص ملفات متقدم ومحترف مع دعم لجميع أنواع الملفات.", features: ["فحص فيروسي فوري", "دعم كل الصيغ", "محركات حماية متعددة", "تقارير مفصلة"] },
+  { name: "AnySaveBot", username: "@AnySaveBot", desc: "محمل شامل لأي محتوى من أي منصة بضغطة واحدة.", features: ["كل المنصات", "جودات متعددة", "بدون إعلانات", "سرعة عالية"] },
+  { name: "HisnAlmuslim_Bot", username: "@HisnAlmuslim_Bot", desc: "حصن المسلم الكامل في بوت واحد.", features: ["أذكار الصباح والمساء", "أدعية من السنة", "سبح وأذكار", "تذكير يومي"] },
+  { name: "PollBot", username: "@PollBot", desc: "استطلاعات رأي احترافية بضغطة واحدة.", features: ["نتائج لحظية", "تصويت سري", "مشاركة سهلة", "إحصائيات بصرية"] },
+  { name: "YTranslateBot", username: "@YTranslateBot", desc: "مترجم فوري بين عشرات اللغات.", features: ["Google Translate", "نصوص طويلة", "كشف تلقائي", "دعم 100+ لغة"] },
+  { name: "FileConverterBot", username: "@FileConverterBot", desc: "حوّل بين أي صيغ ملفات بسهولة.", features: ["صور وفيديو وصوت", "مستندات", "سرعة عالية", "بدون حدود"] },
+  { name: "sharerbot", username: "@sharerbot", desc: "ارفع وشارك ملفاتك الكبيرة برابط مباشر.", features: ["ملفات كبيرة", "روابط مباشرة", "حماية", "سرعة فائقة"] },
+  { name: "etlgr_bot", username: "@etlgr_bot", desc: "إيميل مؤقت لاستلام الرسائل في تليجرام.", features: ["فوري", "خاص", "مؤقت", "بدون تسجيل"] },
+  { name: "mp3toolsbot", username: "@mp3toolsbot", desc: "محرر صوت MP3 متكامل في تليجرام.", features: ["قص ودمج", "رفع الصوت", "تحويل صيغ", "معالجة متقدمة"] },
+  { name: "utubebot", username: "@utubebot", desc: "حمّل فيديوهات يوتيوب بأعلى جودة.", features: ["حتى 4K", "صيغ متعددة", "MP3 منفصل", "بدون إعلانات"] },
+  { name: "u2bu_mp3_bot", username: "@u2bu_mp3_bot", desc: "استخرج الصوت من أي فيديو يوتيوب.", features: ["MP3 عالي الجودة", "سريع", "مباشر", "مجاني"] },
+  { name: "transfershBot", username: "@transfershBot", desc: "نقل ملفات آمن بروابط مؤقتة.", features: ["تشفير", "روابط تنتهي", "ملفات كبيرة", "بدون تسجيل"] }
+];
+
+// ===== الحالة (localStorage) =====
+let items = JSON.parse(localStorage.getItem("tg_yoyo_items") || "[]");
+let mods = JSON.parse(localStorage.getItem("tg_yoyo_mods") || "null") || DEFAULT_MODS;
+let adminLogged = false;
+let currentAdminName = "";
+
+// ===== زرع بيانات الملف الأول مرة واحدة =====
+function seedIfEmpty() {
+  if (localStorage.getItem("tg_yoyo_seeded")) return;
+  if (items.length > 0) { localStorage.setItem("tg_yoyo_seeded", "1"); return; }
+  let idCounter = Date.now();
+  botsData.forEach(cat => {
+    cat.bots.forEach(b => {
+      items.push({
+        id: idCounter++,
+        name: b.name,
+        username: b.username,
+        users: b.users,
+        desc: b.desc,
+        category: cat.category,
+        icon: cat.icon,
+        compact: cat.compact || false,
+        addedBy: "Yoyo (النظام)"
+      });
+    });
+  });
+  saveItems();
+  localStorage.setItem("tg_yoyo_seeded", "1");
+}
+
+function saveItems(){ localStorage.setItem("tg_yoyo_items", JSON.stringify(items)); }
+function saveMods(){ localStorage.setItem("tg_yoyo_mods", JSON.stringify(mods)); }
+
+// ===== استخراج الأقسام الفريدة من العناصر =====
+function getCategories() {
+  const map = new Map();
+  items.forEach(i => {
+    if (!map.has(i.category)) {
+      map.set(i.category, { category: i.category, icon: i.icon || "•", compact: i.compact || false, bots: [] });
+    }
+    map.get(i.category).bots.push(i);
+  });
+  return Array.from(map.values());
+}
+
+// ===== الإحصائيات =====
+function updateStats() {
+  document.getElementById("statTotal").textContent = items.length;
+  document.getElementById("statBots").textContent = featuredBots.length;
+}
+
+// ===== Featured =====
+function renderFeatured() {
+  const grid = document.getElementById("featuredGrid");
+  grid.innerHTML = featuredBots.map((bot, i) => `
+    <div class="featured-card">
+      <div class="featured-header">
+        <div class="featured-num">${i + 1}</div>
+        <div>
+          <div class="featured-name">${bot.name}</div>
+          <span class="bot-username">${bot.username}</span>
+        </div>
+      </div>
+      <p class="featured-desc">${bot.desc}</p>
+      <ul class="features-list">
+        ${bot.features.map(f => `<li>${f}</li>`).join('')}
+      </ul>
+      <a href="https://t.me/${bot.username.replace('@', '')}" target="_blank" class="featured-link">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+        افتح في تليجرام
+      </a>
+    </div>
+  `).join('');
+}
+
+// ===== عرض البوتات =====
+function renderBots() {
+  updateStats();
+  const content = document.getElementById("content");
+  const cats = getCategories();
+  let html = '';
+  cats.forEach((category, idx) => {
+    const compactClass = category.compact ? ' compact' : '';
+    html += `
+      <section class="category-section" data-category="${idx}">
+        <div class="category-header">
+          <div class="category-number">${category.icon}</div>
+          <h2 class="category-title">${category.category}</h2>
+          <span class="category-count">${category.bots.length} بوت</span>
+        </div>
+        <div class="bots-grid">
+          ${category.bots.map(bot => {
+            const adminActions = adminLogged ? `
+              <div class="card-admin-actions">
+                <button class="btn-edit" onclick="openEditItem(${bot.id})">✏️ تعديل</button>
+                <button class="btn-delete" onclick="deleteItem(${bot.id})">🗑️ حذف</button>
+              </div>
+            ` : "";
+            return `
+            <div class="bot-card${compactClass}" data-name="${bot.name.toLowerCase()}" data-desc="${bot.desc.toLowerCase()}" data-username="${bot.username.toLowerCase()}">
+              <div class="bot-header">
+                <div>
+                  <div class="bot-name">${escapeHtml(bot.name)}</div>
+                  <span class="bot-username">${escapeHtml(bot.username)}</span>
+                </div>
+                <span class="bot-users">${escapeHtml(bot.users)}</span>
+              </div>
+              <p class="bot-description">${escapeHtml(bot.desc)}</p>
+              <a href="https://t.me/${bot.username.replace('@', '')}" target="_blank" class="bot-link">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+                افتح البوت
+              </a>
+              ${adminActions}
+              <div class="card-added-by">أضيف بواسطة: <span>${escapeHtml(bot.addedBy || "—")}</span></div>
+            </div>
+          `;
+          }).join('')}
+        </div>
+      </section>
+    `;
+  });
+  content.innerHTML = html + '<div class="no-results" id="noResults">😕 مفيش نتائج للبحث بتاعك.. جرب كلمة تانية</div>';
+  applySearch();
+}
+
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+
+// ===== الفلاتر =====
+function renderFilters() {
+  const filters = document.getElementById("filters");
+  const allCount = items.length;
+  let html = `<button class="filter-btn active" data-filter="all">الكل <span class="filter-count">${allCount}</span></button>`;
+  getCategories().forEach((cat, idx) => {
+    html += `<button class="filter-btn" data-filter="${cat.category}">${cat.category} <span class="filter-count">${cat.bots.length}</span></button>`;
+  });
+  filters.innerHTML = html;
+  
+  filters.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      filters.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const filter = btn.dataset.filter;
+      document.querySelectorAll('.category-section').forEach(sec => {
+        const title = sec.querySelector('.category-title').textContent;
+        if (filter === 'all' || filter === title) {
+          sec.style.display = '';
+        } else {
+          sec.style.display = 'none';
+        }
+      });
+      applySearch();
+    });
+  });
+}
+
+// ===== البحث =====
+let searchTerm = '';
+function applySearch() {
+  const cards = document.querySelectorAll('.bot-card');
+  let visibleCount = 0;
+  cards.forEach(card => {
+    const name = card.dataset.name;
+    const desc = card.dataset.desc;
+    const username = card.dataset.username;
+    const matches = !searchTerm || name.includes(searchTerm) || desc.includes(searchTerm) || username.includes(searchTerm);
+    if (matches) {
+      card.style.display = '';
+      visibleCount++;
+    } else {
+      card.style.display = 'none';
+    }
+  });
+  
+  document.querySelectorAll('.category-section').forEach(sec => {
+    const allCards = sec.querySelectorAll('.bot-card');
+    let hasVisible = false;
+    allCards.forEach(c => {
+      if (c.style.display !== 'none') hasVisible = true;
+    });
+    if (searchTerm && !hasVisible) {
+      sec.style.display = 'none';
+    } else if (searchTerm) {
+      sec.style.display = '';
+    }
+  });
+  
+  const noResults = document.getElementById('noResults');
+  if (visibleCount === 0 && searchTerm) {
+    noResults.classList.add('show');
+  } else {
+    noResults.classList.remove('show');
+  }
+}
+
+document.getElementById('searchBox').addEventListener('input', (e) => {
+  searchTerm = e.target.value.toLowerCase().trim();
+  applySearch();
+});
+
+// ===== الثيمات =====
+document.querySelectorAll(".theme-dot").forEach(dot => {
+  dot.addEventListener("click", () => {
+    document.querySelectorAll(".theme-dot").forEach(d => d.classList.remove("active"));
+    dot.classList.add("active");
+    const theme = dot.dataset.theme;
+    if (theme === "blue") {
+      document.documentElement.removeAttribute("data-theme");
+      document.body.classList.remove("light-mode");
+    } else if (theme === "light") {
+      document.documentElement.removeAttribute("data-theme");
+      document.body.classList.add("light-mode");
+    } else {
+      document.documentElement.setAttribute("data-theme", theme);
+      document.body.classList.remove("light-mode");
+    }
+    localStorage.setItem("tg_yoyo_theme", theme);
+  });
+});
+const savedTheme = localStorage.getItem("tg_yoyo_theme");
+if (savedTheme) {
+  document.querySelectorAll(".theme-dot").forEach(d => d.classList.toggle("active", d.dataset.theme === savedTheme));
+  if (savedTheme === "light") {
+    document.body.classList.add("light-mode");
+  } else if (savedTheme !== "blue") {
+    document.documentElement.setAttribute("data-theme", savedTheme);
+  }
+}
+
+// ===== الوضع الفاتح/الداكن =====
+const themeToggle = document.getElementById('themeToggle');
+const savedLight = localStorage.getItem('theme');
+if (savedLight === 'light') {
+  document.body.classList.add('light-mode');
+  themeToggle.textContent = '☀️';
+}
+themeToggle.addEventListener('click', () => {
+  document.body.classList.toggle('light-mode');
+  const isLight = document.body.classList.contains('light-mode');
+  themeToggle.textContent = isLight ? '☀️' : '🌙';
+  localStorage.setItem('theme', isLight ? 'light' : 'dark');
+});
+
+// ===== Back to top =====
+const backToTop = document.getElementById('backToTop');
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 400) backToTop.classList.add('show');
+  else backToTop.classList.remove('show');
+});
+backToTop.addEventListener('click', () => {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+// ===== طلب إضافة =====
+function openAddRequest(){
+  const list = document.getElementById("modList");
+  const visibleMods = mods.filter(m => m.visible);
+  if (visibleMods.length === 0) {
+    list.innerHTML = '<p style="color:var(--text-secondary);text-align:center;">⚠️ لا يوجد مشرفون متاحون حالياً.</p>';
+  } else {
+    list.innerHTML = visibleMods.map(m => `
+      <div class="mod-item">
+        <div>
+          <div style="font-weight:700;margin-bottom:4px;">${escapeHtml(m.name)}</div>
+          <span>@${escapeHtml(m.id)}</span>
+        </div>
+        <a href="https://t.me/${m.id}" target="_blank" class="mod-link">راسل ↗</a>
+      </div>
+    `).join("");
+  }
+  document.getElementById("addRequestModal").classList.add("show");
+}
+
+// ===== الأدمن =====
+function openAdminLogin(){ document.getElementById("adminLoginModal").classList.add("show"); }
+document.getElementById("adminLoginForm").addEventListener("submit", e => {
+  e.preventDefault();
+  const pass = document.getElementById("adminPassInput").value;
+  const name = document.getElementById("adminNameInput").value.trim();
+  if (pass === ADMIN_PASSWORD && name) {
+    adminLogged = true;
+    currentAdminName = name;
+    document.getElementById("currentAdminName").textContent = name;
+    closeModal("adminLoginModal");
+    document.getElementById("adminPassInput").value = "";
+    document.getElementById("adminNameInput").value = "";
+    document.getElementById("adminPanelModal").classList.add("show");
+    showAdminTab("addItem");
+    renderBots();
+    showToast("✅ مرحباً " + name + "!");
+  } else {
+    showToast("❌ كلمة المرور أو الاسم خطأ");
+  }
+});
+
+function showAdminTab(tab){
+  const c = document.getElementById("adminContent");
+  if (tab === "addItem") {
+    const cats = getCategories();
+    c.innerHTML = `
+      <h3 style="margin-bottom:14px;">➕ إضافة بوت جديد</h3>
+      <form id="addItemForm">
+        <div class="form-group">
+          <label>الاسم</label>
+          <input type="text" id="itemName" required maxlength="60">
+        </div>
+        <div class="form-group">
+          <label>المعرف (@username)</label>
+          <input type="text" id="itemUsername" required>
+        </div>
+        <div class="form-group">
+          <label>القسم</label>
+          <select id="itemCategory" required>
+            ${cats.map(cat => `<option value="${cat.category}">${cat.category}</option>`).join("")}
+            <option value="__new__">➕ قسم جديد...</option>
+          </select>
+        </div>
+        <div class="form-group" id="newCatGroup" style="display:none;">
+          <label>اسم القسم الجديد</label>
+          <input type="text" id="newCatName" placeholder="مثال: 🎮 ترفيه">
+        </div>
+        <div class="form-group">
+          <label>عدد المستخدمين (اختياري)</label>
+          <input type="text" id="itemUsers" placeholder="مثال: 10M+">
+        </div>
+        <div class="form-group">
+          <label>الوصف</label>
+          <textarea id="itemDesc" required maxlength="300"></textarea>
+        </div>
+        <div class="modal-actions">
+          <button type="submit" class="btn btn-primary">✅ إضافة</button>
+        </div>
+      </form>
+    `;
+    document.getElementById("itemCategory").addEventListener("change", e => {
+      document.getElementById("newCatGroup").style.display = e.target.value === "__new__" ? "block" : "none";
+    });
+    document.getElementById("addItemForm").addEventListener("submit", e => {
+      e.preventDefault();
+      let cat = document.getElementById("itemCategory").value;
+      if (cat === "__new__") {
+        cat = document.getElementById("newCatName").value.trim() || "قسم جديد";
+      }
+      const catObj = getCategories().find(c => c.category === cat);
+      items.push({
+        id: Date.now(),
+        name: document.getElementById("itemName").value.trim(),
+        username: document.getElementById("itemUsername").value.trim(),
+        category: cat,
+        icon: catObj ? catObj.icon : "•",
+        compact: false,
+        users: document.getElementById("itemUsers").value.trim() || "—",
+        desc: document.getElementById("itemDesc").value.trim(),
+        addedBy: currentAdminName
+      });
+      saveItems();
+      renderFilters();
+      renderBots();
+      showToast("✅ تمت الإضافة");
+      showAdminTab("addItem");
+    });
+  } else if (tab === "addMod") {
+    c.innerHTML = `
+      <h3 style="margin-bottom:14px;">👤 إضافة مشرف جديد</h3>
+      <form id="addModForm">
+        <div class="form-group">
+          <label>معرف المشرف (@username بدون @)</label>
+          <input type="text" id="modId" required>
+        </div>
+        <div class="form-group">
+          <label>الاسم المعروض</label>
+          <input type="text" id="modName" required>
+        </div>
+        <div class="modal-actions">
+          <button type="submit" class="btn btn-primary">✅ إضافة</button>
+        </div>
+      </form>
+    `;
+    document.getElementById("addModForm").addEventListener("submit", e => {
+      e.preventDefault();
+      const id = document.getElementById("modId").value.trim().replace(/^@/, "");
+      const name = document.getElementById("modName").value.trim();
+      if (mods.some(m => m.id === id)) { showToast("⚠️ المشرف موجود بالفعل"); return; }
+      mods.push({id, name, visible: true});
+      saveMods();
+      showToast("✅ تمت إضافة المشرف");
+      showAdminTab("manageMod");
+    });
+  } else if (tab === "manageMod") {
+    c.innerHTML = `
+      <h3 style="margin-bottom:14px;">📋 إدارة المشرفين</h3>
+      <div class="mod-list">
+        ${mods.map((m, i) => `
+          <div class="mod-item">
+            <div>
+              <div style="font-weight:700;margin-bottom:4px;">${escapeHtml(m.name)}</div>
+              <span>@${escapeHtml(m.id)}</span>
+            </div>
+            <div style="display:flex;gap:6px;">
+              <button class="btn btn-secondary" style="padding:6px 12px;font-size:12px;flex:none;" onclick="toggleModVisible(${i})">${m.visible ? "👁️" : "🚫"}</button>
+              <button class="btn btn-danger" style="padding:6px 12px;font-size:12px;flex:none;" onclick="deleteMod(${i})">🗑️</button>
+            </div>
+          </div>
+        `).join("")}
+      </div>
+    `;
+  } else if (tab === "export") {
+    const data = {items, mods};
+    const blob = new Blob([JSON.stringify(data, null, 2)], {type: "application/json"});
+    const url = URL.createObjectURL(blob);
+    c.innerHTML = `
+      <h3 style="margin-bottom:14px;">💾 تصدير البيانات</h3>
+      <p style="color:var(--text-secondary);margin-bottom:14px;">حمّل ملف البيانات كاملاً (العناصر + المشرفين) للاحتفاظ بنسخة احتياطية.</p>
+      <a href="${url}" download="yoyo-bots-backup.json" class="btn btn-primary" style="display:block;text-align:center;text-decoration:none;">📥 تحميل ملف النسخة الاحتياطية</a>
+    `;
+  } else if (tab === "import") {
+    c.innerHTML = `
+      <h3 style="margin-bottom:14px;">📥 استيراد البيانات</h3>
+      <p style="color:var(--text-secondary);margin-bottom:14px;">اختر ملف JSON لاستيراد البيانات (سيتم استبدال البيانات الحالية).</p>
+      <input type="file" id="importFile" accept=".json" style="padding:10px;background:var(--bg-card);border:1px solid var(--border);border-radius:10px;color:var(--text-primary);width:100%;">
+      <div class="modal-actions" style="margin-top:14px;">
+        <button class="btn btn-primary" onclick="doImport()">📥 استيراد</button>
+      </div>
+    `;
+  }
+}
+
+function toggleModVisible(i){ mods[i].visible = !mods[i].visible; saveMods(); showAdminTab("manageMod"); }
+function deleteMod(i){ if(confirm("حذف هذا المشرف؟")){ mods.splice(i,1); saveMods(); showAdminTab("manageMod"); } }
+function doImport(){
+  const f = document.getElementById("importFile").files[0];
+  if (!f) { showToast("⚠️ اختر ملفاً أولاً"); return; }
+  const r = new FileReader();
+  r.onload = e => {
+    try {
+      const data = JSON.parse(e.target.result);
+      if (data.items) items = data.items;
+      if (data.mods) mods = data.mods;
+      saveItems(); saveMods();
+      renderFilters(); renderBots();
+      showToast("✅ تم الاستيراد بنجاح");
+    } catch { showToast("❌ ملف غير صالح"); }
+  };
+  r.readAsText(f);
+}
+
+function openEditItem(id){
+  const item = items.find(i => i.id === id);
+  if (!item) return;
+  document.getElementById("editItemId").value = id;
+  document.getElementById("editItemName").value = item.name;
+  document.getElementById("editItemUsername").value = item.username;
+  document.getElementById("editItemDesc").value = item.desc;
+  document.getElementById("editItemModal").classList.add("show");
+}
+
+document.getElementById("editItemForm").addEventListener("submit", e => {
+  e.preventDefault();
+  const id = parseInt(document.getElementById("editItemId").value);
+  const item = items.find(i => i.id === id);
+  if (!item) return;
+  item.name = document.getElementById("editItemName").value.trim();
+  item.username = document.getElementById("editItemUsername").value.trim();
+  item.desc = document.getElementById("editItemDesc").value.trim();
+  saveItems();
+  renderFilters();
+  renderBots();
+  closeModal("editItemModal");
+  showToast("✅ تم حفظ التعديلات");
+});
+
+function deleteItem(id){
+  if (!confirm("هل تريد حذف هذا البوت نهائياً؟")) return;
+  items = items.filter(i => i.id !== id);
+  saveItems();
+  renderFilters();
+  renderBots();
+  showToast("🗑️ تم الحذف");
+}
+
+function closeModal(id){ document.getElementById(id).classList.remove("show"); }
+document.querySelectorAll(".modal-overlay").forEach(m => {
+  m.addEventListener("click", e => { if (e.target === m) m.classList.remove("show"); });
+});
+
+function showToast(msg){
+  const t = document.getElementById("toast");
+  t.textContent = msg;
+  t.classList.add("show");
+  setTimeout(() => t.classList.remove("show"), 2500);
+}
+
+// ===== تشغيل =====
+seedIfEmpty();
+renderFeatured();
+renderFilters();
+renderBots();
+</script>
+</body>
+</html>
